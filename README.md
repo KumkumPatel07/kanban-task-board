@@ -42,6 +42,11 @@ A modern, responsive Kanban Task Board built with React.js. It helps users creat
 6. Delete an individual task using the × button.
 7. Use Clear Board to remove all tasks.
 
+## 📷 Screenshots
+
+![Desktop View](images/DesktopView.png)
+![Mobile View](images/MobileView.jpeg)
+![Mobile View](images/MobileView2.jpeg)
 
 ## 💾 Data Persistence
 
