@@ -45,8 +45,8 @@ A modern, responsive Kanban Task Board built with React.js. It helps users creat
 ## 📷 Screenshots
 
 ![Desktop View](images/DesktopView.png)
-![Mobile View](images/MobileView.jpeg)
-![Mobile View](images/MobileView2.jpeg)
+![Mobile View](images/MobileView.png)
+![Mobile View](images/MobileView2.png)
 
 ## 💾 Data Persistence
 
