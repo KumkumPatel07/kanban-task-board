@@ -17,7 +17,7 @@ A modern, responsive Kanban Task Board built with React.js. It helps users creat
 -- Delete tasks
 -- Clear the complete board
 -- Automatic task persistence
--- Responsive dark-themed UI
+-- Responsive light-themed UI
 -- Task counters for each column
 -- Clean and modern dashboard design
 
